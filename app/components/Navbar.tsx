@@ -1,13 +1,15 @@
+'use client';
 import { assets } from '@/assets/assets'
 import Image from 'next/image'
 import Hero from '../sections/Hero'
-import React from 'react'
 import { useState,useEffect } from "react"
 import { Menu, X } from "lucide-react"
+import {useTranslations} from 'next-intl';
+import {NextIntlClientProvider, useMessages} from 'next-intl';
 
 
 const Navbar = () => {
-
+    const t = useTranslations('Navigation');
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
@@ -32,6 +34,7 @@ const Navbar = () => {
 
   return (
     <>
+    {t('home')}
       <div className="relative min-h-screen w-full overflow-hidden" >
         <nav className=
         {`fixed   w-full
