@@ -2,7 +2,7 @@
 
 import {useEffect, useState} from 'react';
 import Image from 'next/image';
-import {Menu, X} from 'lucide-react';
+import {Menu, MessageCircle, X} from 'lucide-react';
 import {useTranslations} from 'next-intl';
 import {assets} from '@/assets/assets';
 import LocaleSwitcher from './LocaleSwitcher';
@@ -40,12 +40,44 @@ export default function Navbar() {
             : 'bg-gradient-to-b from-obsidian/80 via-obsidian/35 to-transparent border-b border-transparent'
         }`}
       >
-        <div className="mx-auto flex h-16 sm:h-20 max-w-7xl items-center justify-between gap-4 px-5 sm:px-8 lg:px-12">
-          {/* Logo */}
+        <div className="mx-auto grid h-16 sm:h-20 max-w-7xl grid-cols-[1fr_auto_1fr] items-center gap-3 px-4 sm:px-8 lg:px-12">
+          {/* Left column: Desktop Nav / Mobile Menu Trigger */}
+          <div className="flex items-center justify-start">
+            <nav
+              className="hidden lg:flex items-center gap-7 text-xs tracking-arch uppercase text-white/80 whitespace-nowrap"
+              aria-label="Primary"
+            >
+              {NAV_ITEMS.map((item) => (
+                <a
+                  key={item.key}
+                  href={item.href}
+                  className="py-2 transition-colors hover:text-white"
+                >
+                  {t(item.key)}
+                </a>
+              ))}
+            </nav>
+
+            <button
+              type="button"
+              onClick={() => setIsOpen((prev) => !prev)}
+              aria-label={isOpen ? t('menuClose') : t('menuOpen')}
+              aria-expanded={isOpen}
+              className="inline-flex lg:hidden h-11 w-11 -ml-2 items-center justify-center text-white transition-opacity hover:opacity-80 cursor-pointer"
+            >
+              {isOpen ? (
+                <X size={24} strokeWidth={1.5} />
+              ) : (
+                <Menu size={24} strokeWidth={1.5} />
+              )}
+            </button>
+          </div>
+
+          {/* Center column: Dead-center Brand Logo */}
           <a
             href="#top"
             onClick={closeMenu}
-            className="flex shrink-0 items-center"
+            className="flex shrink-0 items-center justify-center"
             aria-label="Entasis Engineering Limited"
           >
             <Image
@@ -58,45 +90,26 @@ export default function Navbar() {
             />
           </a>
 
-          {/* Desktop Navigation */}
-          <nav
-            className="hidden lg:flex items-center gap-8 text-xs tracking-arch uppercase text-white/80"
-            aria-label="Primary"
-          >
-            {NAV_ITEMS.map((item) => (
+          {/* Right column: Desktop Locale + CTA / Mobile Consultation Icon */}
+          <div className="flex items-center justify-end gap-5">
+            <div className="hidden lg:flex items-center gap-5 whitespace-nowrap">
+              <LocaleSwitcher />
               <a
-                key={item.key}
-                href={item.href}
-                className="py-2 transition-colors hover:text-white"
+                href="#consultation"
+                className="border border-bronze px-4 py-2.5 text-xs tracking-arch uppercase text-[#e8dfd2] transition-colors hover:bg-bronze hover:text-white"
               >
-                {t(item.key)}
+                {t('cta')}
               </a>
-            ))}
-          </nav>
+            </div>
 
-          {/* Desktop Actions */}
-          <div className="hidden lg:flex items-center gap-6">
-            <LocaleSwitcher />
             <a
               href="#consultation"
-              className="border border-bronze px-4 py-2.5 text-xs tracking-arch uppercase text-[#e8dfd2] transition-colors hover:bg-bronze hover:text-white"
+              onClick={closeMenu}
+              aria-label={t('cta')}
+              className="inline-flex lg:hidden h-11 w-11 -mr-2 items-center justify-center text-white/90 transition-colors hover:text-bronze-light"
             >
-              {t('cta')}
+              <MessageCircle size={20} strokeWidth={1.5} />
             </a>
-          </div>
-
-          {/* Mobile Right Controls */}
-          <div className="flex lg:hidden items-center gap-3">
-            <LocaleSwitcher />
-            <button
-              type="button"
-              onClick={() => setIsOpen((prev) => !prev)}
-              aria-label={isOpen ? t('menuClose') : t('menuOpen')}
-              aria-expanded={isOpen}
-              className="inline-flex h-11 w-11 items-center justify-center text-white transition-opacity hover:opacity-80 cursor-pointer"
-            >
-              {isOpen ? <X size={24} strokeWidth={1.5} /> : <Menu size={24} strokeWidth={1.5} />}
-            </button>
           </div>
         </div>
       </header>
@@ -108,27 +121,36 @@ export default function Navbar() {
           role="dialog"
           aria-modal="true"
         >
-          <nav className="flex flex-col divide-y divide-white/10 border-y border-white/10">
-            {NAV_ITEMS.map((item) => (
+          <div className="space-y-6">
+            <div className="flex items-center justify-between border-b border-white/10 pb-4">
+              <span className="text-xs uppercase tracking-arch text-white/50">
+                {t('switchLang')}
+              </span>
+              <LocaleSwitcher onSelect={closeMenu} />
+            </div>
+
+            <nav className="flex flex-col divide-y divide-white/10 border-b border-white/10">
+              {NAV_ITEMS.map((item) => (
+                <a
+                  key={item.key}
+                  href={item.href}
+                  onClick={closeMenu}
+                  className="flex min-h-[56px] items-center justify-between font-editorial text-2xl tracking-wide text-white/90 hover:text-white"
+                >
+                  <span>{t(item.key)}</span>
+                  <span className="text-xs text-bronze-light">→</span>
+                </a>
+              ))}
               <a
-                key={item.key}
-                href={item.href}
+                href="#consultation"
                 onClick={closeMenu}
-                className="flex min-h-[56px] items-center justify-between font-editorial text-2xl tracking-wide text-white/90 hover:text-white"
+                className="flex min-h-[56px] items-center justify-between font-editorial text-2xl tracking-wide text-bronze-light"
               >
-                <span>{t(item.key)}</span>
-                <span className="text-xs text-bronze-light">→</span>
+                <span>{t('cta')}</span>
+                <span className="text-xs">→</span>
               </a>
-            ))}
-            <a
-              href="#consultation"
-              onClick={closeMenu}
-              className="flex min-h-[56px] items-center justify-between font-editorial text-2xl tracking-wide text-bronze-light"
-            >
-              <span>{t('cta')}</span>
-              <span className="text-xs">→</span>
-            </a>
-          </nav>
+            </nav>
+          </div>
 
           <div className="space-y-4 text-xs text-white/60">
             <p className="leading-relaxed">{t('address')}</p>
