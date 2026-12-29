@@ -16,9 +16,9 @@ export default function Footer() {
             <Image
               src={assets.logo}
               alt="ENTASIS 鉑麗工程"
-              width={200}
-              height={50}
-              className="h-8 w-auto object-contain opacity-95"
+              width={240}
+              height={60}
+              className="h-[38px] w-auto object-contain opacity-95"
             />
             <p className="text-sm text-white/85">{t('company')}</p>
             <p className="text-xs leading-relaxed text-white/60">

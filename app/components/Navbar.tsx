@@ -81,10 +81,10 @@ export default function Navbar() {
             <Image
               src={assets.logo}
               alt="ENTASIS 鉑麗工程"
-              width={200}
-              height={50}
+              width={240}
+              height={60}
               priority
-              className="h-7 sm:h-9 w-auto object-contain"
+              className="h-[34px] sm:h-[43px] w-auto object-contain"
             />
           </a>
 

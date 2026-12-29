@@ -25,7 +25,6 @@ const cormorant = Cormorant_Garamond({
 
 const notoSansTC = Noto_Sans_TC({
   variable: '--font-noto-sans-tc',
-  weight: ['300', '400', '500', '600'],
   preload: false
 });
 
