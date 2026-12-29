@@ -2,49 +2,232 @@
 // See: https://next-intl.dev/docs/workflows/typescript#messages-arguments
 
 declare const messages: {
-  "Error": {
-    "description": "<p>We've unfortunately encountered an error.</p><p>You can try to <retry>reload the page</retry> you were visiting.</p>",
-    "title": "Something went wrong!"
+  "Meta": {
+    "title": "Entasis Engineering Limited | Detached House Execution & Direct-Production Systems in Hong Kong",
+    "description": "Focused on Fairview Park, Palm Springs, Hong Lok Yuen, Crescendo and nearby detached houses in Hong Kong. Garden hardscaping, exterior painting & waterproofing, poured concrete gatehouses, Buildings Department submissions, and directly produced system windows, shutters & custom cabinetry."
   },
-  "IndexPage": {
-    "description": "This is a basic example that demonstrates the usage of <code>next-intl</code> with the Next.js App Router. Try changing the locale in the top right corner and see how the content changes.",
-    "title": "next-intl example"
+  "Nav": {
+    "services": "Execution",
+    "products": "Systems",
+    "estates": "Estates",
+    "process": "Process",
+    "contact": "Book Visit",
+    "cta": "Book Visit",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "switchLang": "Switch language",
+    "address": "Unit B, 16/F, Kings Wing Plaza Phase 2, 1 On Kwan Street, Sha Tin, N.T."
   },
-  "LocaleLayout": {
-    "title": "next-intl example"
+  "Hero": {
+    "eyebrow": "Fairview Park · Palm Springs · Hong Lok Yuen · Crescendo · Nearby Villas",
+    "title": "From poured concrete gatehouses to whole-home delivery.",
+    "subtitle": "Beyond 3D renders. We execute detached-house builds on site, submit documentation to the Buildings Department and relevant authorities, and participate directly in producing our windows, shutters, and cabinetry.",
+    "ctaPrimary": "Book Site Assessment",
+    "ctaSecondary": "Explore Our Systems",
+    "scroll": "Scroll",
+    "videoNote": "Film · Entasis Engineering"
   },
-  "LocaleSwitcher": {
-    "label": "Change language",
-    "locale": "{locale, select, de {Deutsch} en {English} other {Unknown}}"
+  "Services": {
+    "eyebrow": "ON-SITE EXECUTION",
+    "title": "Four pillars of real detached-house delivery",
+    "desc": "Detached-house projects demand weatherproofing, outdoor masonry, and statutory filings. One accountable team coordinates every trade from start to handover.",
+    "p1": {
+      "num": "01",
+      "title": "Garden Planning & Hardscaping",
+      "desc": "From proper falls, drainage, and stone paving to exterior lighting — turning underused or ponding gardens into everyday outdoor living space."
+    },
+    "p2": {
+      "num": "02",
+      "title": "Exterior Painting & Waterproofing",
+      "desc": "Repairing substrate cracking, peeling coatings, and roof/facade ingress in mature houses — treated properly from the base layer up."
+    },
+    "p3": {
+      "num": "03",
+      "title": "In-Situ Concrete Gatehouses",
+      "desc": "Rebar, timber formwork, and poured reinforced concrete portals with integrated mailboxes, intercoms, concealed lighting, and meter enclosures."
+    },
+    "p4": {
+      "num": "04",
+      "title": "Buildings Dept. & Authority Submissions",
+      "desc": "Preparing and submitting required documents to the Buildings Department and other relevant authorities so homeowners proceed with clarity."
+    }
   },
-  "Manifest": {
-    "name": "next-intl example"
-  },
-  "Navigation": {
-    "home": "Home",
-    "pathnames": "Pathnames"
-  },
-  "NotFoundPage": {
-    "description": "Please double-check the browser address bar or use the navigation to go to a known page.",
-    "title": "Page not found"
-  },
-  "PageLayout": {
-    "links": {
-      "docs": {
-        "description": "Learn more about next-intl in the official docs.",
-        "href": "https://next-intl.dev",
-        "title": "Docs"
+  "Products": {
+    "eyebrow": "DIRECT PRODUCTION SYSTEMS",
+    "title": "Directly produced — distinct from standard HK market goods",
+    "subtitle": "From the entrance portal to interior joinery, our team stays directly involved in production specs and site tolerances rather than assembling off-the-shelf stock.",
+    "hint": "Select a system to compare",
+    "oursLabel": "Entasis Direct Production",
+    "hkLabel": "Typical HK Market",
+    "estatesLabel": "Common Estate Fit",
+    "cta": "Request Samples & Site Visit",
+    "specNote": "Exact extrusion profiles, glazing, and hardware specifications are confirmed in writing after site measurement.",
+    "items": {
+      "windows": {
+        "tab": "System Windows",
+        "category": "Building Envelope",
+        "name": "System Aluminium Windows",
+        "caption": "Storm-rated, acoustic and watertight glazing tailored to exposed NT houses",
+        "summary": "Built for wind exposure, typhoon driving rain, and road noise — managed from frame structure and concealed drainage through to gasket sealing.",
+        "ours": "Directly involved in production: frame specification, hardware, sealing details, and facade colour matching tailored per opening, followed by site waterproofing.",
+        "hk": "Typically relies on generic local stock extrusions with limited acoustic, watertight, or colour-matching flexibility.",
+        "estates": "Fairview Park · Palm Springs · Hong Lok Yuen"
       },
-      "source": {
-        "description": "Browse the source code of this example on GitHub.",
-        "href": "https://github.com/amannn/next-intl/tree/main/examples/example-app-router",
-        "title": "Source code"
+      "door": {
+        "tab": "Armoured Door",
+        "category": "Entry Security",
+        "name": "Exterior Armoured Door (with Smart Lock)",
+        "caption": "Weather-resistant durability, heavy security, and restrained architectural form",
+        "summary": "Designed for direct exterior exposure, uniting multi-point security steelwork with integrated electronic access.",
+        "ours": "Coordinated with gatehouse formwork and concealed conduit so frame tones, threshold drainage, and smart-lock wiring finish cleanly.",
+        "hk": "Door suppliers and masonry trades often work separately, resulting in exposed wiring, colour mismatches, and threshold leaks.",
+        "estates": "Palm Springs · Crescendo · Hong Lok Yuen"
+      },
+      "shutter": {
+        "tab": "Garage Shutter",
+        "category": "Facade Integration",
+        "name": "Motorised Garage Roller Shutter",
+        "caption": "Low-noise, weatherproof operation finished flush with your facade",
+        "summary": "Replaces rattling, dated metal grilles with a quiet, minimal shutter conceived as part of the architecture.",
+        "ours": "Directly involved in production with custom widths, facade-matched coatings, low-noise motorisation, and concealed box detailing.",
+        "hk": "Standard market options come in few finishes with bulky exposed boxes and louder operation.",
+        "estates": "Fairview Park · Palm Springs · Crescendo"
+      },
+      "furniture": {
+        "tab": "Custom Cabinetry",
+        "category": "Whole-Home Interiors",
+        "name": "Bespoke Whole-Home Custom Cabinetry",
+        "caption": "Consistent tone and joinery across every floor, built for HK humidity",
+        "summary": "Multi-storey homes expose every colour mismatch and wide gap. We also serve as an authorised Oppolia distributor.",
+        "ours": "Direct production oversight coordinated seamlessly with M&E rough-in, AC diffusers, lighting coves, and crisp site finishing.",
+        "hk": "Fragmented workshops frequently deliver inconsistent finishes across floors and rough junctions around ceilings and lighting.",
+        "estates": "Crescendo · The Vineyard · Hong Lok Yuen"
+      },
+      "gatehouse": {
+        "tab": "Concrete Gatehouse",
+        "category": "Entrance Structure",
+        "name": "Reinforced Concrete Gatehouse",
+        "caption": "Built on site with rebar, formwork, and poured concrete",
+        "summary": "Your house's first impression and privacy threshold, marrying stone, exterior paint, and architectural lighting.",
+        "ours": "Executed in-house on site alongside Buildings Department / authority filings and flush integration with armoured doors and shutters.",
+        "hk": "Many interior studios refuse outdoor concrete work, forcing separate subcontractors and leak-prone junctions.",
+        "estates": "Fairview Park · Palm Springs · Hong Lok Yuen"
+      },
+      "glasshouse": {
+        "tab": "Garden Glasshouse",
+        "category": "Outdoor Living",
+        "name": "Garden Glasshouse",
+        "caption": "A year-round second living room linking interior and garden",
+        "summary": "Extends the lounge into the courtyard for dining, morning coffee, or entertaining regardless of rain or summer heat.",
+        "ours": "Integrated with garden falls, wall flashing waterproofing, and authority / estate-deed review using insulated glazing systems.",
+        "hk": "Basic canopies trap summer heat and commonly leak along wall joints during heavy storms.",
+        "estates": "Palm Springs · Hong Lok Yuen · Crescendo"
       }
     }
   },
-  "PathnamesPage": {
-    "description": "<p>The pathnames are internationalized too.</p><p>If you're using the default language English, you'll see <code>/en/pathnames</code> in the browser address bar on this page.</p><p>If you change the locale to German, the URL is localized accordingly (<code>/de/pfadnamen</code>).</p>",
-    "title": "Pathnames"
+  "Estates": {
+    "eyebrow": "SERVICE FOCUS",
+    "title": "Based in Sha Tin, built for New Territories villas",
+    "desc": "Our office at Unit B, 16/F, Kings Wing Plaza Phase 2 connects directly to Tai Po and Yuen Long / Ngau Tam Mei, allowing Mr. James Chong and our site team to supervise every project personally.",
+    "credential": "Past residential experience also includes Broadview Villa (Happy Valley) and City Garden, North Point (2025 London Design Awards Gold). We bring that same discipline to every detached house we deliver.",
+    "items": {
+      "fairview": {
+        "name": "Fairview Park",
+        "en": "錦綉花園",
+        "desc": "Exterior waterproofing, system window upgrades, garage shutters, poured concrete gatehouses, and garden renewals."
+      },
+      "palmsprings": {
+        "name": "Palm Springs",
+        "en": "加州花園",
+        "desc": "Concrete portals, armoured smart entry doors, garden glasshouses, and multi-floor storage."
+      },
+      "honglokyuen": {
+        "name": "Hong Lok Yuen",
+        "en": "康樂園",
+        "desc": "Full villa renovations, roof & facade waterproofing, authority submissions, and expansive hardscaping."
+      },
+      "crescendo": {
+        "name": "Crescendo & Nearby Villas",
+        "en": "意花園及附近獨立屋",
+        "desc": "Including The Vineyard & Royal Palms: whole-home custom cabinetry, glasshouses, and facade refinements."
+      }
+    }
+  },
+  "Process": {
+    "eyebrow": "EXECUTION PROCESS",
+    "title": "Four clear stages from survey to handover",
+    "steps": {
+      "s1": {
+        "num": "01",
+        "title": "On-Site Survey & Diagnosis",
+        "desc": "Mr. Chong's team inspects waterproofing, drainage, window leaks, and gatehouse layout in person."
+      },
+      "s2": {
+        "num": "02",
+        "title": "Proposal, Drawings & Filings",
+        "desc": "Clear itemized scope and material schedule, plus document preparation for Buildings Dept. and authorities where required."
+      },
+      "s3": {
+        "num": "03",
+        "title": "Direct Production & Site Build",
+        "desc": "Window, shutter, and cabinetry manufacturing tracked in sync with waterproofing, masonry, and garden trades."
+      },
+      "s4": {
+        "num": "04",
+        "title": "Inspection & Aftercare",
+        "desc": "Water testing, hardware calibration, and snag-free finishing backed by direct post-handover contact."
+      }
+    }
+  },
+  "Consultation": {
+    "eyebrow": "PRIVATE CONSULTATION",
+    "title": "Book a site visit or Sha Tin sample viewing",
+    "desc": "Select your estate and scope below to generate a ready-to-send WhatsApp message for Mr. James Chong's team (WeChat & Xiaohongshu supported too).",
+    "estateLabel": "Estate / Area",
+    "scopeLabel": "Services or systems (multi-select)",
+    "timingLabel": "Target timeline",
+    "previewTitle": "Generated WhatsApp message",
+    "socialHint": "WeChat & Xiaohongshu supported",
+    "copyBtn": "Copy message",
+    "copied": "Copied to clipboard",
+    "photoTip": "Tip: Attaching 1–2 site photos or a floor plan speeds up our initial assessment.",
+    "timings": {
+      "asap": "As soon as possible for a site visit",
+      "months3": "Planning to start within 3–6 months",
+      "explore": "Initial inquiry & Sha Tin sample viewing"
+    },
+    "estates": {
+      "fairview": "Fairview Park (錦綉花園)",
+      "palmsprings": "Palm Springs (加州花園)",
+      "honglokyuen": "Hong Lok Yuen (康樂園)",
+      "crescendo": "Crescendo (意花園)",
+      "nearby": "Nearby Yuen Long / Tai Po Villa",
+      "island": "Hong Kong Island Residence"
+    },
+    "scopes": {
+      "garden": "Garden hardscaping",
+      "waterproof": "Exterior painting & waterproofing",
+      "gatehouse": "Concrete gatehouse",
+      "bd": "BD / authority submissions",
+      "windows": "System aluminium windows",
+      "door": "Armoured smart door",
+      "shutter": "Garage roller shutter",
+      "glasshouse": "Garden glasshouse",
+      "furniture": "Custom cabinetry"
+    }
+  },
+  "Footer": {
+    "company": "Entasis Engineering Limited",
+    "contact": "Contact: Mr. James Chong (莊先生)",
+    "address": "Unit B, 16/F, Kings Wing Plaza Phase 2, 1 On Kwan Street, Sha Tin, N.T., Hong Kong",
+    "phonePlaceholder": "WhatsApp / Tel: [TBD]",
+    "wechatPlaceholder": "WeChat / Xiaohongshu: [TBD]",
+    "channels": "Direct Channels",
+    "rights": "© 2026 Entasis Engineering Limited. All rights reserved."
+  },
+  "MobileBar": {
+    "products": "Systems",
+    "book": "Book Visit"
   }
 };
 export default messages;

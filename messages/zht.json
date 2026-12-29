@@ -1,46 +1,229 @@
 {
-  "Error": {
-    "description": "<p>Es ist leider ein Problem aufgetreten.</p><p>Du kannst versuchen <retry>diese Seite neu zu laden</retry>.</p>",
-    "title": "Etwas ist schief gelaufen!"
+  "Meta": {
+    "title": "Entasis 鉑麗設計工程｜新界獨立屋施工落地・門窗卷閘與全屋訂製",
+    "description": "專注錦綉花園、加州花園、康樂園、意花園及附近獨立屋。提供花園工程、外牆油漆防水、釘板落石屎起門樓、屋宇署及相關政府部門文件提交，並直接參與系統鋁窗、車房卷閘、裝甲門及高級全屋訂製傢俬生產。"
   },
-  "IndexPage": {
-    "description": "Dies ist ein Beispiel, das die Verwendung von <code>next-intl</code> mit dem Next.js App Router demonstriert. Bei Ändern der Sprache rechts oben ändert sich der Inhalt dieser Seite.",
-    "title": "next-intl Beispiel"
+  "Nav": {
+    "services": "核心施工",
+    "products": "源頭產品",
+    "estates": "服務屋苑",
+    "process": "施工流程",
+    "contact": "預約勘察",
+    "cta": "預約勘察",
+    "menuOpen": "開啟選單",
+    "menuClose": "關閉選單",
+    "switchLang": "切換語言",
+    "address": "香港新界沙田安群街 1 號京瑞廣場二期 16 樓 B 室"
   },
-  "LocaleLayout": {
-    "title": "next-intl Beispiel"
+  "Hero": {
+    "eyebrow": "錦綉花園 · 加州花園 · 康樂園 · 意花園 · 附近獨立屋",
+    "title": "由釘板落石屎起門樓，到全屋訂製落地。",
+    "subtitle": "不只停留在效果圖。我們專注新界獨立屋實地施工、向屋宇署及相關政府部門提交文件，並直接參與鋁窗、卷閘與訂製傢俬生產。",
+    "ctaPrimary": "預約實地勘察",
+    "ctaSecondary": "了解源頭生產產品",
+    "scroll": "向下瀏覽",
+    "videoNote": "實景影像 · 鉑麗設計工程"
   },
-  "LocaleSwitcher": {
-    "label": "Sprache ändern",
-    "locale": "{locale, select, de {Deutsch} en {English} other {Unbekannt}}"
+  "Services": {
+    "eyebrow": "ON-SITE EXECUTION",
+    "title": "真正落到實地的四大核心能力",
+    "desc": "獨立屋工程同時牽涉戶外防水、結構門面及政府部門文件。由同一團隊統籌跟進，避免不同工種互相推卸。",
+    "p1": {
+      "num": "01",
+      "title": "花園規劃與硬景施工",
+      "desc": "從地面斜度、排水渠位、石材鋪設到戶外燈光配置，讓原本荒廢或積水的花園成為日常延伸空間。"
+    },
+    "p2": {
+      "num": "02",
+      "title": "外牆油漆與防水工程",
+      "desc": "針對樓齡較高洋房的外牆剝落、微裂縫與天台滲水問題，由底層修補及防水處理做起，而非表面補油。"
+    },
+    "p3": {
+      "num": "03",
+      "title": "釘板落石屎起門樓",
+      "desc": "由紮鐵、釘板至現澆石屎構築獨立屋門樓，同步預留信箱、對講機、隱藏燈槽及戶外電箱位置。"
+    },
+    "p4": {
+      "num": "04",
+      "title": "屋宇署及相關部門文件提交",
+      "desc": "協助準備並向屋宇署及其他相關政府部門提交所需文件，跟進合規申報流程，讓業主安心動工。"
+    }
   },
-  "Manifest": {
-    "name": ""
-  },
-  "Navigation": {
-    "home": "Start",
-    "pathnames": "Pfadnamen"
-  },
-  "NotFoundPage": {
-    "description": "Bitte überprüfe die Addressleiste deines Browsers oder verwende die Navigation um zu einer bekannten Seite zu wechseln.",
-    "title": "Seite nicht gefunden"
-  },
-  "PageLayout": {
-    "links": {
-      "docs": {
-        "description": "Erfahre mehr über next-intl in der offiziellen Dokumentation.",
-        "href": "https://next-intl.dev",
-        "title": "Dokumentation"
+  "Products": {
+    "eyebrow": "DIRECT PRODUCTION SYSTEMS",
+    "title": "直接參與生產，與香港普遍做法有何不同",
+    "subtitle": "由門樓到客廳，六大獨立屋核心系統均由團隊直接跟進生產與收口標準，非一般拼湊式現貨。",
+    "hint": "點選系統查看對比",
+    "oursLabel": "Entasis 直接參與生產",
+    "hkLabel": "香港市場普遍做法",
+    "estatesLabel": "常見應用屋苑",
+    "cta": "索取實辦及預約勘察",
+    "specNote": "實際型材、玻璃及五金規格將於實地勘察後按工程需要列明於報價單。",
+    "items": {
+      "windows": {
+        "tab": "系統鋁窗",
+        "category": "建築外殼系統",
+        "name": "系統鋁窗",
+        "caption": "為新界空曠受風環境打造的防風雨隔音門窗系統",
+        "summary": "針對獨立屋迎風面大、颱風滲水及車聲問題，從型材結構、隱藏排水到膠條密封一併把關。",
+        "ours": "直接參與生產，按項目風壓、洞口比例與外牆顏色訂製型材、五金及密封結構，並跟進現場防水打膠。",
+        "hk": "普遍採用標準現貨鋁料及公版配件，隔音防風水效能與外牆配色彈性相對有限。",
+        "estates": "錦綉花園 · 加州花園 · 康樂園"
       },
-      "source": {
-        "description": "Sieh dir den Quellcode dieses Beispiels auf GitHub an.",
-        "href": "https://github.com/amannn/next-intl/tree/main/examples/example-app-router",
-        "title": "Quellcode"
+      "door": {
+        "tab": "戶外裝甲門",
+        "category": "入戶保安門面",
+        "name": "戶外裝甲門（連電子門鎖）",
+        "caption": "兼顧耐候日曬雨淋、重型保安與沉穩入戶氣質",
+        "summary": "專為戶外直曝環境設計，將重型門體、多點保安結構與內嵌電子門鎖統一於門面美學之中。",
+        "ours": "與石屎門樓及暗喉預埋同步設計，統一門框顏色、門檻導水與電子鎖接線收口。",
+        "hk": "常見裝門與泥水工程分家，電子鎖後加走線外露，門邊較易滲水或出現色差。",
+        "estates": "加州花園 · 意花園 · 康樂園"
+      },
+      "shutter": {
+        "tab": "車房卷閘",
+        "category": "車位立面整合",
+        "name": "車房卷閘",
+        "caption": "低噪耐候、色彩與外牆立面齊平收口的電動卷閘",
+        "summary": "取代傳統吵耳易生鏽的舊式鐵閘，讓車房成為建築外立面乾淨俐落的一部分。",
+        "ours": "直接參與生產，按門洞尺吋訂製葉片質感、外牆同色塗裝及靜音摩打配置，同步隱藏閘箱。",
+        "hk": "市面選擇多限於少數標準色，閘箱外露厚重，開合聲響亦較明顯。",
+        "estates": "錦綉花園 · 加州花園 · 意花園"
+      },
+      "furniture": {
+        "tab": "高級全屋訂製傢俬",
+        "category": "室內核心系統",
+        "name": "高級全屋訂製傢俬",
+        "caption": "跨樓層材質與色調統一，兼顧香港潮濕氣候防潮",
+        "summary": "獨立屋樓層多、採光強，任何色差與粗糙收口都會一覽無遺。我們同時亦為 Oppolia 授權分銷商。",
+        "ours": "直接參與生產控管，由前期水電冷氣定位、跨層對色到現場極窄收口一手對接。",
+        "hk": "普遍散單工場製作，跨層易出現色差，收口較粗且易與燈槽、冷氣出風衝突。",
+        "estates": "意花園 · 葡萄園 · 康樂園"
+      },
+      "gatehouse": {
+        "tab": "石屎門樓",
+        "category": "實地入戶結構",
+        "name": "石屎門樓",
+        "caption": "由實地紮鐵、釘板至現澆石屎構築的耐用門面",
+        "summary": "獨立屋的第一眼印象與私隱屏障，結合石材、油漆與暖光照明，抵禦長期戶外日曬雨淋。",
+        "ours": "團隊親身落手釘板落石屎，同步配合屋宇署／相關部門文件提交，並與裝甲門及車閘無縫結合。",
+        "hk": "不少設計公司不承接戶外石屎結構，業主需另搵散工，交界位置易裂開滲水。",
+        "estates": "錦綉花園 · 加州花園 · 康樂園"
+      },
+      "glasshouse": {
+        "tab": "花園玻璃屋",
+        "category": "戶外生活延伸",
+        "name": "花園玻璃屋",
+        "caption": "讓庭院不再受雨天與酷熱限制的第二客廳",
+        "summary": "連接室內客廳與戶外花園，適合一家人用餐、品茶及接待親友，全年皆宜。",
+        "ours": "統籌花園地台排水、外牆防水接駁及部門／屋苑規定檢視，重視隔熱玻璃與密封細節。",
+        "hk": "一般鋁架玻璃蓬隔熱不足、夏季焗熱，靠牆接駁位在暴雨時常見滲水。",
+        "estates": "加州花園 · 康樂園 · 意花園"
       }
     }
   },
-  "PathnamesPage": {
-    "description": "<p>Auch die Pfadnamen sind internationalisiert.</p><p>Wenn du die Standardsprache Englisch verwendest, siehst du <code>/en/pathnames</code> in der Adressleiste des Browsers auf dieser Seite.</p><p>Wenn du die Sprache auf Deutsch änderst, wird die URL entsprechend lokalisiert (<code>/de/pfadnamen</code>).</p>",
-    "title": "Pfadnamen"
+  "Estates": {
+    "eyebrow": "SERVICE FOCUS",
+    "title": "沙田總部出發，專注新界獨立屋與洋房",
+    "desc": "辦公室位於沙田安群街 1 號京瑞廣場二期 16 樓 B 室，直連大埔及元朗／牛潭尾主要幹線，方便莊先生及工程團隊親身到場勘察、度尺與監工。",
+    "credential": "過往住宅項目亦涵蓋跑馬地樂景園及北角城市花園（其中城市花園項目曾獲 2025 倫敦設計大獎金獎）；團隊將同樣嚴謹的施工與細節標準，帶進每一座獨立屋工程。",
+    "items": {
+      "fairview": {
+        "name": "錦綉花園",
+        "en": "Fairview Park",
+        "desc": "外牆油漆防水、舊窗升級系統鋁窗、車房卷閘、釘板落石屎起門樓及花園翻新。"
+      },
+      "palmsprings": {
+        "name": "加州花園",
+        "en": "Palm Springs",
+        "desc": "石屎門樓建造、戶外裝甲電子門、花園玻璃屋及全屋多層訂製收納。"
+      },
+      "honglokyuen": {
+        "name": "康樂園",
+        "en": "Hong Lok Yuen",
+        "desc": "成熟洋房全屋改造、天台與外牆防水修護、部門文件申報及大型花園硬景。"
+      },
+      "crescendo": {
+        "name": "意花園及附近獨立屋",
+        "en": "Crescendo & Nearby Villas",
+        "desc": "包括葡萄園、加州豪庭等鄰近洋房：高級全屋訂製傢俬、花園玻璃屋及門面升級。"
+      }
+    }
+  },
+  "Process": {
+    "eyebrow": "EXECUTION PROCESS",
+    "title": "四步施工落地流程，全程清楚透明",
+    "steps": {
+      "s1": {
+        "num": "01",
+        "title": "實地勘察與需求診斷",
+        "desc": "莊先生團隊親臨現場，檢視外牆防水、排水、門窗滲漏及門樓空間，按實際居住需要規劃。"
+      },
+      "s2": {
+        "num": "02",
+        "title": "報價、圖則與部門文件",
+        "desc": "列出清晰工程範圍及物料明細，如涉所需申報，協助向屋宇署及相關政府部門提交文件。"
+      },
+      "s3": {
+        "num": "03",
+        "title": "直接參與生產與現場施工",
+        "desc": "同步跟進系統鋁窗、卷閘及訂製傢俬生產進度，與現場泥水、防水、花園工序無縫銜接。"
+      },
+      "s4": {
+        "num": "04",
+        "title": "逐項驗收與售後跟進",
+        "desc": "完工進行試水、開合及收口檢查，交付後提供清晰跟進聯絡，無後顧之憂。"
+      }
+    }
+  },
+  "Consultation": {
+    "eyebrow": "PRIVATE CONSULTATION",
+    "title": "預約實地勘察或沙田睇辦",
+    "desc": "選擇屋苑及有興趣的項目，系統會即時整理好 WhatsApp 訊息，方便傳送予莊先生團隊（亦可同步透過 WeChat 或小紅書聯絡）。",
+    "estateLabel": "屋苑 / 地區",
+    "scopeLabel": "工程或產品項目（可多選）",
+    "timingLabel": "預計動工或了解時間",
+    "previewTitle": "已整理的 WhatsApp 查詢訊息",
+    "socialHint": "同步支援 WeChat / 小紅書",
+    "copyBtn": "複製查詢訊息",
+    "copied": "已複製到剪貼簿",
+    "photoTip": "提示：如手上有現場相片或平面圖，傳送訊息時一併附上可加快初步評估。",
+    "timings": {
+      "asap": "希望盡快安排實地勘察",
+      "months3": "預計未來 3 至 6 個月內動工",
+      "explore": "初步了解及預約沙田睇辦"
+    },
+    "estates": {
+      "fairview": "錦綉花園 Fairview Park",
+      "palmsprings": "加州花園 Palm Springs",
+      "honglokyuen": "康樂園 Hong Lok Yuen",
+      "crescendo": "意花園 Crescendo",
+      "nearby": "元朗／大埔附近獨立屋",
+      "island": "港島住宅項目"
+    },
+    "scopes": {
+      "garden": "花園工程",
+      "waterproof": "外牆油漆防水",
+      "gatehouse": "釘板落石屎起門樓",
+      "bd": "屋宇署／部門文件提交",
+      "windows": "系統鋁窗",
+      "door": "戶外裝甲門連電子鎖",
+      "shutter": "車房卷閘",
+      "glasshouse": "花園玻璃屋",
+      "furniture": "高級全屋訂製傢俬"
+    }
+  },
+  "Footer": {
+    "company": "鉑麗設計工程有限公司",
+    "contact": "聯絡人：莊先生（Mr. James Chong）",
+    "address": "香港新界沙田安群街 1 號京瑞廣場二期 16 樓 B 室",
+    "phonePlaceholder": "WhatsApp / 電話：[待填寫]",
+    "wechatPlaceholder": "WeChat / 小紅書：[待填寫]",
+    "channels": "服務與查詢渠道",
+    "rights": "© 2026 Entasis Engineering Limited. 版權所有。"
+  },
+  "MobileBar": {
+    "products": "源頭產品",
+    "book": "預約勘察"
   }
 }

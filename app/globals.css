@@ -1,26 +1,64 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bone: #f5f3ef;
+  --stone: #eae6df;
+  --paper: #faf8f5;
+  --obsidian: #121110;
+  --charcoal: #1c1b19;
+  --ink: #1c1b19;
+  --muted: #645f58;
+  --bronze: #8e7657;
+  --bronze-light: #c8b08e;
+  --hairline: #d4cec4;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bone: var(--bone);
+  --color-stone: var(--stone);
+  --color-paper: var(--paper);
+  --color-obsidian: var(--obsidian);
+  --color-charcoal: var(--charcoal);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-bronze: var(--bronze);
+  --color-bronze-light: var(--bronze-light);
+  --color-hairline: var(--hairline);
+  --font-sans: var(--font-inter), var(--font-noto-sans-tc), "PingFang HK", "Microsoft JhengHei", sans-serif;
+  --font-serif: var(--font-cormorant), var(--font-noto-serif-tc), "Songti TC", Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: var(--obsidian);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bone);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.tracking-arch {
+  letter-spacing: 0.16em;
+}
+
+.tracking-wide-arch {
+  letter-spacing: 0.22em;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }

@@ -1,93 +1,147 @@
-"use client";
-import { assets } from "@/assets/assets";
-import Image from "next/image";
-import Hero from "../sections/Hero";
-import { useState, useEffect } from "react";
-import { Menu, X } from "lucide-react";
-import { useTranslations } from "next-intl";
-import { NextIntlClientProvider, useMessages } from "next-intl";
-import LocaleSwitcher from "./LocaleSwitcher";
-import MobileMenu from "./MobileMenu";
-import { menulinks } from "./UIData";
+'use client';
 
-const Navbar = () => {
-  const t = useTranslations("Navigation");
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(true);
+import {useEffect, useState} from 'react';
+import Image from 'next/image';
+import {Menu, X} from 'lucide-react';
+import {useTranslations} from 'next-intl';
+import {assets} from '@/assets/assets';
+import LocaleSwitcher from './LocaleSwitcher';
+import {useLockBodyScroll} from './useLockBodyScroll';
+
+const NAV_ITEMS = [
+  {key: 'services', href: '#services'},
+  {key: 'products', href: '#products'},
+  {key: 'estates', href: '#estates'},
+  {key: 'process', href: '#process'}
+] as const;
+
+export default function Navbar() {
+  const t = useTranslations('Nav');
+  const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
-  const toggleMenu = () => {
-    setIsMobileMenuOpen((open) => !open);
-    console.log("clicked");
-  };
+  useLockBodyScroll(isOpen);
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY >= 20);
-    };
-
-    window.addEventListener("scroll", handleScroll);
-
-    return () => window.removeEventListener("scroll", handleScroll);
+    const onScroll = () => setIsScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener('scroll', onScroll, {passive: true});
+    return () => window.removeEventListener('scroll', onScroll);
   }, []);
+
+  const closeMenu = () => setIsOpen(false);
 
   return (
     <>
-      <div className="relative  w-full">
-        <nav
-          className={`fixed   w-full
-         bg-black  h-18  flex  justify-between left-0 z-10
-         transition-all duration-500
-         ${isScrolled ? "md:top-0 md:bg-black" : "md:top-10 md:bg-black/40"} 
-         `}
-        >
-          <div className="flex pl-4 container mx-auto md:px-20 items-center ">
-            <div className="hidden md:flex md:flex-1 space-x-4 text-neutral-50 text-sm font-semibold">
-              {
-              t(menulinks[0].text)}
-            </div>
-            <div className="logo w-80  ">
-              <a href="">
-                <Image
-                  src={assets.logo}
-                  width="260"
-                  className=""
-                  alt="Entasis Engineering Limited"
-                  loading="eager"
-                />
+      <header
+        className={`fixed inset-x-0 top-0 z-50 transition-colors duration-150 ${
+          isScrolled || isOpen
+            ? 'bg-obsidian/95 backdrop-blur-md border-b border-white/10'
+            : 'bg-gradient-to-b from-obsidian/80 via-obsidian/35 to-transparent border-b border-transparent'
+        }`}
+      >
+        <div className="mx-auto flex h-16 sm:h-20 max-w-7xl items-center justify-between gap-4 px-5 sm:px-8 lg:px-12">
+          {/* Logo */}
+          <a
+            href="#top"
+            onClick={closeMenu}
+            className="flex shrink-0 items-center"
+            aria-label="Entasis Engineering Limited"
+          >
+            <Image
+              src={assets.logo}
+              alt="ENTASIS 鉑麗工程"
+              width={200}
+              height={50}
+              priority
+              className="h-7 sm:h-9 w-auto object-contain"
+            />
+          </a>
+
+          {/* Desktop Navigation */}
+          <nav
+            className="hidden lg:flex items-center gap-8 text-xs tracking-arch uppercase text-white/80"
+            aria-label="Primary"
+          >
+            {NAV_ITEMS.map((item) => (
+              <a
+                key={item.key}
+                href={item.href}
+                className="py-2 transition-colors hover:text-white"
+              >
+                {t(item.key)}
               </a>
-            </div>
+            ))}
+          </nav>
 
-            {/* mobile nav */}
-
-            <button
-              className="md:hidden pr-4 ml-auto cursor-pointer z-50 transition-all"
-              onClick={toggleMenu}
+          {/* Desktop Actions */}
+          <div className="hidden lg:flex items-center gap-6">
+            <LocaleSwitcher />
+            <a
+              href="#consultation"
+              className="border border-bronze px-4 py-2.5 text-xs tracking-arch uppercase text-[#e8dfd2] transition-colors hover:bg-bronze hover:text-white"
             >
-              {isMobileMenuOpen ? <Menu size={36} /> : <X size={36} />}
-            </button>
-
-            <div className="hidden md:flex md:flex-1  justify-end space-x-4 text-neutral-50 text-sm font-semibold">
-              right
-            </div>
+              {t('cta')}
+            </a>
           </div>
-        </nav>
-        {/* mobile menu */}
 
-        <div
-          className={isMobileMenuOpen ? "hidden" : "md:hidden relative z-20 container w-full"}
-        >
-          <div className=" bg-amber-800 w-full absolute top-18 ">
-            <div className="h-8 flex items-center bg-zinc-600">
-              <LocaleSwitcher />
-            </div>
-           <MobileMenu />
+          {/* Mobile Right Controls */}
+          <div className="flex lg:hidden items-center gap-3">
+            <LocaleSwitcher />
+            <button
+              type="button"
+              onClick={() => setIsOpen((prev) => !prev)}
+              aria-label={isOpen ? t('menuClose') : t('menuOpen')}
+              aria-expanded={isOpen}
+              className="inline-flex h-11 w-11 items-center justify-center text-white transition-opacity hover:opacity-80 cursor-pointer"
+            >
+              {isOpen ? <X size={24} strokeWidth={1.5} /> : <Menu size={24} strokeWidth={1.5} />}
+            </button>
           </div>
         </div>
+      </header>
 
-        <Hero />
-      </div>
+      {/* Fullscreen Mobile Drawer */}
+      {isOpen && (
+        <div
+          className="fixed inset-0 z-40 flex flex-col justify-between bg-obsidian px-6 pt-24 pb-10 text-bone lg:hidden"
+          role="dialog"
+          aria-modal="true"
+        >
+          <nav className="flex flex-col divide-y divide-white/10 border-y border-white/10">
+            {NAV_ITEMS.map((item) => (
+              <a
+                key={item.key}
+                href={item.href}
+                onClick={closeMenu}
+                className="flex min-h-[56px] items-center justify-between font-editorial text-2xl tracking-wide text-white/90 hover:text-white"
+              >
+                <span>{t(item.key)}</span>
+                <span className="text-xs text-bronze-light">→</span>
+              </a>
+            ))}
+            <a
+              href="#consultation"
+              onClick={closeMenu}
+              className="flex min-h-[56px] items-center justify-between font-editorial text-2xl tracking-wide text-bronze-light"
+            >
+              <span>{t('cta')}</span>
+              <span className="text-xs">→</span>
+            </a>
+          </nav>
+
+          <div className="space-y-4 text-xs text-white/60">
+            <p className="leading-relaxed">{t('address')}</p>
+            <a
+              href="#consultation"
+              onClick={closeMenu}
+              className="block w-full bg-bronze py-3.5 text-center text-xs uppercase tracking-arch text-white"
+            >
+              {t('cta')}
+            </a>
+          </div>
+        </div>
+      )}
     </>
   );
-};
-
-export default Navbar;
+}
