@@ -34,24 +34,22 @@ export default function Navbar() {
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-50 transition-colors duration-150 ${
-          isScrolled || isOpen
-            ? 'bg-obsidian/95 backdrop-blur-md border-b border-white/10'
-            : 'bg-gradient-to-b from-obsidian/80 via-obsidian/35 to-transparent border-b border-transparent'
+        className={`fixed inset-x-0 top-0 z-50 bg-obsidian border-b border-white/10 transition-shadow duration-150 ${
+          isScrolled ? 'shadow-[0_8px_30px_rgba(0,0,0,0.45)]' : ''
         }`}
       >
         <div className="mx-auto grid h-16 sm:h-20 max-w-7xl grid-cols-[1fr_auto_1fr] items-center gap-3 px-4 sm:px-8 lg:px-12">
           {/* Left column: Desktop Nav / Mobile Menu Trigger */}
           <div className="flex items-center justify-start">
             <nav
-              className="hidden lg:flex items-center gap-7 text-xs tracking-arch uppercase text-white/80 whitespace-nowrap"
+              className="hidden lg:flex items-center gap-7 text-xs tracking-arch uppercase text-white/90 whitespace-nowrap"
               aria-label="Primary"
             >
               {NAV_ITEMS.map((item) => (
                 <a
                   key={item.key}
                   href={item.href}
-                  className="py-2 transition-colors hover:text-white"
+                  className="py-2 transition-colors hover:text-bronze-light"
                 >
                   {t(item.key)}
                 </a>

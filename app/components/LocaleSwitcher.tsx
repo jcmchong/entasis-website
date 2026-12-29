@@ -40,7 +40,7 @@ export default function LocaleSwitcher({className = '', onSelect}: Props) {
         return (
           <div key={loc} className="inline-flex items-center">
             {idx > 0 && (
-              <span className="mx-1.5 text-white/25 select-none" aria-hidden="true">
+              <span className="mx-1.5 text-white/35 select-none" aria-hidden="true">
                 |
               </span>
             )}
@@ -52,7 +52,7 @@ export default function LocaleSwitcher({className = '', onSelect}: Props) {
               className={`min-h-[32px] px-1.5 text-xs tracking-arch transition-colors cursor-pointer ${
                 active
                   ? 'text-white font-medium'
-                  : 'text-white/55 hover:text-white'
+                  : 'text-white/75 hover:text-white'
               }`}
             >
               {localeLabels[loc]}
