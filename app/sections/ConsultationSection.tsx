@@ -28,17 +28,17 @@ const SCOPE_KEYS = [
 
 const TIMING_KEYS = ['asap', 'months3', 'explore'] as const;
 
-export default function ConsultationSection() {
+export default function ConsultationSection({
+  defaultScopes = ['waterproof', 'windows', 'gatehouse']
+}: {
+  defaultScopes?: string[];
+}) {
   const locale = useLocale() as AppLocale;
   const t = useTranslations('Consultation');
 
   const [estate, setEstate] = useState<(typeof ESTATE_KEYS)[number]>('fairview');
   const [timing, setTiming] = useState<(typeof TIMING_KEYS)[number]>('asap');
-  const [selectedScopes, setSelectedScopes] = useState<string[]>([
-    'waterproof',
-    'windows',
-    'gatehouse'
-  ]);
+  const [selectedScopes, setSelectedScopes] = useState<string[]>(defaultScopes);
   const [copied, setCopied] = useState(false);
 
   const toggleScope = (key: string) => {

@@ -2,7 +2,9 @@
 
 import {useState} from 'react';
 import Image from 'next/image';
+import {ArrowRight, Box} from 'lucide-react';
 import {useTranslations} from 'next-intl';
+import {Link} from '@/i18n/navigation';
 
 const PRODUCT_META = [
   {key: 'windows', image: '/images/window-canopy.jpg'},
@@ -128,6 +130,16 @@ export default function ProductsSection() {
                   {t('estatesLabel')}：{t(`items.${activeKey}.estates`)}
                 </span>
               </div>
+              {activeKey === 'windows' && (
+                <Link
+                  href="/systems/aluminium-windows"
+                  className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 border border-obsidian bg-transparent px-5 py-3 text-xs uppercase tracking-arch text-obsidian transition-colors hover:bg-obsidian hover:text-bone"
+                >
+                  <Box size={14} />
+                  <span>{t('exploreWindow3d')}</span>
+                  <ArrowRight size={14} />
+                </Link>
+              )}
               <a
                 href="#consultation"
                 className="inline-flex min-h-[44px] w-full items-center justify-center bg-obsidian px-5 py-3 text-xs uppercase tracking-arch text-bone transition-colors hover:bg-bronze"

@@ -58,6 +58,7 @@
     "hkLabel": "Typical HK Market",
     "estatesLabel": "Common Estate Fit",
     "cta": "Request Samples & Site Visit",
+    "exploreWindow3d": "Explore 3D System Window Page",
     "specNote": "Exact extrusion profiles, glazing, and hardware specifications are confirmed in writing after site measurement.",
     "items": {
       "windows": {
@@ -225,5 +226,175 @@
   "MobileBar": {
     "products": "Systems",
     "book": "Book Visit"
+  },
+  "WindowPage": {
+    "meta": {
+      "title": "3D System Aluminium Windows | Entasis Engineering Limited (HK Detached Houses)",
+      "description": "Engineered system aluminium windows for Fairview Park, Palm Springs, Hong Lok Yuen, Crescendo & NT detached houses. Direct factory participation, PA66 thermal break, double Low-E glazing, exterior waterproofing & Buildings Dept. submissions."
+    },
+    "hero": {
+      "breadcrumbHome": "Home",
+      "breadcrumbProducts": "Systems",
+      "breadcrumbCurrent": "System Windows 3D",
+      "eyebrow": "DIRECT PRODUCTION · 3D ARCHITECTURAL WINDOW SYSTEM",
+      "title": "Storm-rated system aluminium windows built for HK detached houses.",
+      "subtitle": "Orbit 360°, operate the sash, or explode all five engineered layers in real time to see how our direct profile production, concealed drainage, and exterior waterproof sealing stop typhoon leaks and highway noise.",
+      "cta3d": "Interact with 3D Model",
+      "ctaBook": "Book Site Measurement",
+      "badgeDirect": "Direct Factory Production · Custom Facade Colour Matching · Buildings Dept. Coordination"
+    },
+    "viewer": {
+      "modeLabel": "View Mode",
+      "modes": {
+        "assembled": "Assembled 3D",
+        "exploded": "Exploded 5 Layers",
+        "section": "Corner Cutaway"
+      },
+      "actionLabel": "Sash Operation",
+      "actions": {
+        "closed": "Sealed Closed",
+        "casement": "Casement 65°",
+        "tilt": "Tilt Microvent"
+      },
+      "finishLabel": "Custom Exterior Finish",
+      "finishes": {
+        "charcoal": "Obsidian Charcoal",
+        "bronze": "Architectural Bronze",
+        "champagne": "Champagne Titanium",
+        "ivory": "Warm Ivory"
+      },
+      "layersLabel": "Inspect Assembly Layer",
+      "activeLayerLabel": "Selected Layer",
+      "controls": {
+        "hint": "Drag to orbit 360° · Select any layer on the right to isolate engineering details",
+        "zoomIn": "Zoom In",
+        "zoomOut": "Zoom Out",
+        "reset": "Reset Camera"
+      },
+      "layers": {
+        "seal": {
+          "num": "01",
+          "name": "Wall Reveal Repair & Weatherproof Sealing",
+          "spec": "Substrate masonry repair around reveal + dual-pass weather-grade neutral silicone",
+          "why": "Detached-house leaks rarely come from glass failure — they start at hollow render or perished perimeter sealant. We repair the wall reveal and sill fall together."
+        },
+        "frame": {
+          "num": "02",
+          "name": "Multi-Chamber Frame & Concealed Drainage",
+          "spec": "Direct factory profile spec · Pressure-equalized drainage slots & storm caps",
+          "why": "Under driving typhoon pressure, water entering outer tracks is channeled cleanly back outside instead of ponding over interior timber floors."
+        },
+        "thermal": {
+          "num": "03",
+          "name": "PA66 Thermal Break & Triple EPDM Gaskets",
+          "spec": "PA66 GF25 polyamide thermal barrier + continuous vulcanized corner gaskets",
+          "why": "Cuts afternoon western solar heat transfer across aluminium while creating airtight compression lines that silence wind whistle and road rumble."
+        },
+        "glass": {
+          "num": "04",
+          "name": "Double-Glazed Low-E Tempered IGU",
+          "spec": "Tempered safety panes + warm-edge spacer (laminated acoustic glass optional)",
+          "why": "Essential for exposed New Territories houses near highways — reduces AC load under strong sun and dramatically lowers outdoor traffic noise."
+        },
+        "hardware": {
+          "num": "05",
+          "name": "Multi-Point Locking Gear & 304 Hinges",
+          "spec": "304 stainless steel heavy-duty friction stays + perimeter compression cam locks",
+          "why": "One turn of the handle pulls all four sash edges tight into the EPDM seals, keeping heavy panes aligned and smooth for years."
+        }
+      }
+    },
+    "comparison": {
+      "eyebrow": "ENGINEERING COMPARISON",
+      "title": "Direct-production system windows vs. typical HK stock installations",
+      "subtitle": "Whole-house window replacement involves dozens of openings and exterior scaffolding. Compromising on extrusions or perimeter flashing leads to recurring leaks.",
+      "oursTitle": "Entasis Direct Production & On-Site Execution",
+      "marketTitle": "Typical HK Off-the-Shelf Market",
+      "rows": {
+        "r1": {
+          "label": "Extrusion & Thermal Break",
+          "ours": "Directly specified per opening wind load and span with multi-chamber reinforcement and PA66 thermal barrier.",
+          "market": "Relies on generic thin-wall stock sections prone to deflection and heat conduction on large spans."
+        },
+        "r2": {
+          "label": "Drainage & Typhoon Watertightness",
+          "ours": "Engineered pressure-equalized drainage chambers plus dual-pass exterior weather silicone and spray testing.",
+          "market": "Depends mainly on surface silicone caulk; strong wind pressure forces water over flat sills."
+        },
+        "r3": {
+          "label": "Facade Colour & Architectural Match",
+          "ours": "Factory powder/fluorocarbon finish matched directly with Entasis exterior paint, shutters, and armoured doors.",
+          "market": "Limited to a few standard stock colours that clash with newly painted facades or stone gatehouses."
+        },
+        "r4": {
+          "label": "Reveal Masonry & Waterproofing",
+          "ours": "Same site team handles exterior render repair, waterproof priming, and sill slope alongside installation.",
+          "market": "Window installers leave perimeter cracks untouched, creating finger-pointing between trades if leaks appear."
+        },
+        "r5": {
+          "label": "Buildings Dept. & Authority Filings",
+          "ours": "Coordinates document preparation and submission to the Buildings Department and relevant authorities when required.",
+          "market": "Many crews skip statutory filing support, leaving estate or BD queries entirely on the homeowner."
+        }
+      }
+    },
+    "estates": {
+      "eyebrow": "DETACHED HOUSE SCENARIOS",
+      "title": "Tailored to four New Territories detached-house estates",
+      "desc": "Operating from Kings Wing Plaza Phase 2 in Sha Tin, our team knows each estate's construction era, facade rules, and wind exposure.",
+      "cards": {
+        "c1": {
+          "estate": "Fairview Park (錦綉花園)",
+          "issue": "Open northern plains expose mature single-pane sliding windows to driving rain, frame corrosion, and whistling wind.",
+          "solution": "Upgrades to multi-point casement/tilt systems with concealed drainage plus coordinated exterior wall waterproofing."
+        },
+        "c2": {
+          "estate": "Palm Springs (加州花園)",
+          "issue": "Highway proximity and strong western sun call for better acoustic & solar control paired with unified facade styling.",
+          "solution": "Double Low-E or laminated acoustic glazing matched seamlessly in tone to concrete gatehouses and garage shutters."
+        },
+        "c3": {
+          "estate": "Hong Lok Yuen (康樂園)",
+          "issue": "Generous multi-floor villa openings carry heavy glass panes that cause standard hinges to sag over time.",
+          "solution": "Heavy-duty 304 stainless hardware with reinforced frames preserving garden views and effortless daily operation."
+        },
+        "c4": {
+          "estate": "Crescendo & Nearby Villas (意花園等)",
+          "issue": "Recent builds and interiors demand slim interior sightlines aligned cleanly with bespoke cabinetry and curtain pelmets.",
+          "solution": "Survey coordinates directly with whole-home joinery and M&E drops so window reveals and blinds finish flush."
+        }
+      }
+    },
+    "execution": {
+      "eyebrow": "FROM SURVEY TO HANDOVER",
+      "title": "On-site execution from laser survey to water spray testing",
+      "desc": "A great extrusion is only half the job — the rest is protecting wall waterproofing during removal, plumbing every frame true, and water testing before handover.",
+      "steps": {
+        "e1": {
+          "num": "01",
+          "title": "On-Site Survey & Ingress Diagnosis by Mr. Chong's Team",
+          "desc": "Inspects wind exposure, existing render cracks around reveals, curtain box clearances, and scaffolding access at every opening."
+        },
+        "e2": {
+          "num": "02",
+          "title": "Buildings Dept. & Authority Documentation",
+          "desc": "Reviews Minor Works or estate management requirements and coordinates document submission with relevant government authorities."
+        },
+        "e3": {
+          "num": "03",
+          "title": "Direct Production & Finish Sample Sign-Off",
+          "desc": "Oversees extrusion thickness, PA66 thermal break, IGU sealing, and facade colour swatches — physical sections viewable in Sha Tin."
+        },
+        "e4": {
+          "num": "04",
+          "title": "Sub-Frame Fixing, Perimeter Sealing & Spray Test",
+          "desc": "Repairs reveal waterproofing before mounting frames, applies two-stage weather silicone, and runs high-pressure spray tests."
+        }
+      }
+    },
+    "stickyBack": {
+      "home": "Home",
+      "book": "Book Survey"
+    }
   }
 }

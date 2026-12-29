@@ -4,15 +4,16 @@ import {useEffect, useState} from 'react';
 import Image from 'next/image';
 import {Menu, MessageCircle, X} from 'lucide-react';
 import {useTranslations} from 'next-intl';
+import {Link} from '@/i18n/navigation';
 import {assets} from '@/assets/assets';
 import LocaleSwitcher from './LocaleSwitcher';
 import {useLockBodyScroll} from './useLockBodyScroll';
 
 const NAV_ITEMS = [
-  {key: 'services', href: '#services'},
-  {key: 'products', href: '#products'},
-  {key: 'estates', href: '#estates'},
-  {key: 'process', href: '#process'}
+  {key: 'services', href: '/#services'},
+  {key: 'products', href: '/#products'},
+  {key: 'estates', href: '/#estates'},
+  {key: 'process', href: '/#process'}
 ] as const;
 
 export default function Navbar() {
@@ -46,13 +47,13 @@ export default function Navbar() {
               aria-label="Primary"
             >
               {NAV_ITEMS.map((item) => (
-                <a
+                <Link
                   key={item.key}
                   href={item.href}
                   className="py-2 transition-colors hover:text-bronze-light"
                 >
                   {t(item.key)}
-                </a>
+                </Link>
               ))}
             </nav>
 
@@ -72,8 +73,8 @@ export default function Navbar() {
           </div>
 
           {/* Center column: Dead-center Brand Logo */}
-          <a
-            href="#top"
+          <Link
+            href="/"
             onClick={closeMenu}
             className="flex shrink-0 items-center justify-center"
             aria-label="Entasis Engineering Limited"
@@ -86,7 +87,7 @@ export default function Navbar() {
               priority
               className="h-[34px] sm:h-[43px] w-auto object-contain"
             />
-          </a>
+          </Link>
 
           {/* Right column: Desktop Locale + CTA / Mobile Consultation Icon */}
           <div className="flex items-center justify-end gap-5">
@@ -129,7 +130,7 @@ export default function Navbar() {
 
             <nav className="flex flex-col divide-y divide-white/10 border-b border-white/10">
               {NAV_ITEMS.map((item) => (
-                <a
+                <Link
                   key={item.key}
                   href={item.href}
                   onClick={closeMenu}
@@ -137,7 +138,7 @@ export default function Navbar() {
                 >
                   <span>{t(item.key)}</span>
                   <span className="text-xs text-bronze-light">→</span>
-                </a>
+                </Link>
               ))}
               <a
                 href="#consultation"
