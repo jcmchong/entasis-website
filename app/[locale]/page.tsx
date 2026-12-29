@@ -6,11 +6,13 @@ import PreNavbar from "@/app/components/PreNavbar";
 
 export default function Home() {
   return (
-     <>
-     <PreNavbar />
-      <Navbar />
+    <>
+      <div className="relative">
+        <PreNavbar />
+        <Navbar />
 
-      <div className="h-96 w-full bg-amber-600"></div>
-  </>
+        <div className="h-96 w-full bg-amber-600"></div>
+      </div>
+    </>
   );
 }

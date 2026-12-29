@@ -1,5 +1,7 @@
 import React from 'react'
-import { useState,useEffect } from "react";
+import { useState,useEffect } from "react"
+import LocaleSwitcher from './LocaleSwitcher'
+
 
 const PreNavbar = () => {
 
@@ -24,25 +26,8 @@ const PreNavbar = () => {
         
         `}>
         {/*  Pre-navbar Left*/} 
-        <div>
-          <ul className="flex pl-4 gap-4 text-xs font-semibold">
-            <li>
-              <a href="/en" title="English">
-                EN
-              </a>
-            </li>
-            <li>
-              <a href="/es" title="繁體中文">
-                繁體中文
-              </a>
-            </li>
-            <li>
-              <a href="/cn" title="简体中文">
-                简体中文
-              </a>
-            </li>
-          </ul>
-        </div>
+          <LocaleSwitcher />
+        
 
         {/*  Pre-navbar Right*/}
         <div className="right">

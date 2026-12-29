@@ -1,12 +1,12 @@
 import {defineRouting} from 'next-intl/routing';
 
 export const routing = defineRouting({
-  locales: ['en', 'de'],
+  locales: ['en', 'zht','zhs'],
   defaultLocale: 'en',
   pathnames: {
     '/': '/',
     '/pathnames': {
-      de: '/pfadnamen'
+      zht: '/pfadnamen'
     }
   }
 });

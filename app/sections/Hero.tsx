@@ -3,7 +3,7 @@ import React from 'react'
 const Hero = () => {
   return (
     <>
-    <div className='md:-top-18 z-10'>
+    <div className='md:-top-18 z-10 '>
             <video
               className="h-dvh w-full object-cover animate-clip bg-clip-padding "
               autoPlay
